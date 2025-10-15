@@ -1,8 +1,6 @@
-public class Circle extends Shape implements interfa{
+public class Circle extends Shape {
     double radio;
-    public void queso(){
 
-    }
     public Circle(double radio){
         this.radio = radio;
     }
